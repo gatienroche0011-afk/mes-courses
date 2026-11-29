@@ -3038,5 +3038,54 @@
         "unit": ""
       }
     ]
+  },
+  {
+    "id": 1795961823784,
+    "name": "Lasagnes",
+    "emoji": "🍽️",
+    "cat": "autre",
+    "servings": 2,
+    "desc": "",
+    "author": "Gatien et Margot",
+    "authorColor": "#D4605A",
+    "ingredients": [
+      {
+        "name": "Boeuf",
+        "quantity": 500,
+        "unit": "G"
+      },
+      {
+        "name": "Carottes",
+        "quantity": 2,
+        "unit": ""
+      },
+      {
+        "name": "Sauce tomate",
+        "quantity": 50,
+        "unit": "Cl"
+      }
+    ],
+    "optional": [
+      {
+        "name": "Parmezan",
+        "quantity": 1,
+        "unit": ""
+      },
+      {
+        "name": "Beurre",
+        "quantity": 100,
+        "unit": "G"
+      },
+      {
+        "name": "Farine",
+        "quantity": 100,
+        "unit": "G"
+      },
+      {
+        "name": "Lait",
+        "quantity": 1,
+        "unit": "L"
+      }
+    ]
   }
 ]
