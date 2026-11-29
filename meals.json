@@ -3063,6 +3063,11 @@
         "name": "Sauce tomate",
         "quantity": 50,
         "unit": "Cl"
+      },
+      {
+        "name": "Pâte a lasagnes",
+        "quantity": 1,
+        "unit": ""
       }
     ],
     "optional": [
