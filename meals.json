@@ -2999,5 +2999,44 @@
         "unit": ""
       }
     ]
+  },
+  {
+    "id": 1795957229101,
+    "name": "Pâtes thon pesto rosso poivrons",
+    "emoji": "🍽️",
+    "cat": "autre",
+    "servings": 2,
+    "desc": "",
+    "author": "Gatien et Margot",
+    "authorColor": "#2ECC71",
+    "ingredients": [
+      {
+        "name": "Pâtes",
+        "quantity": 1,
+        "unit": ""
+      },
+      {
+        "name": "Thon",
+        "quantity": 1,
+        "unit": ""
+      },
+      {
+        "name": "Pesto rosso",
+        "quantity": 1,
+        "unit": ""
+      },
+      {
+        "name": "Poivrons",
+        "quantity": 2,
+        "unit": ""
+      }
+    ],
+    "optional": [
+      {
+        "name": "Parmesan",
+        "quantity": 1,
+        "unit": ""
+      }
+    ]
   }
 ]
