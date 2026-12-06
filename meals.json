@@ -2707,7 +2707,7 @@
     "servings": 2,
     "desc": "",
     "author": "Gatien et Margot",
-    "authorColor": "#D4605A",
+    "authorColor": "#2ECC71",
     "ingredients": [
       {
         "name": "Pâte brisée",
@@ -2720,11 +2720,6 @@
         "unit": ""
       },
       {
-        "name": "Boursin",
-        "quantity": 1,
-        "unit": ""
-      },
-      {
         "name": "Gruyère",
         "quantity": 1,
         "unit": ""
@@ -2732,6 +2727,11 @@
       {
         "name": "Oeufs",
         "quantity": 4,
+        "unit": ""
+      },
+      {
+        "name": "Allumettes de bacon",
+        "quantity": 1,
         "unit": ""
       }
     ],
