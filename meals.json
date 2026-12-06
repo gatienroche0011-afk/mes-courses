@@ -3092,5 +3092,59 @@
         "unit": "L"
       }
     ]
+  },
+  {
+    "id": 1796581161178,
+    "name": "Cake",
+    "emoji": "🍽️",
+    "cat": "autre",
+    "servings": 2,
+    "desc": "",
+    "author": "Gatien et Margot",
+    "authorColor": "#2ECC71",
+    "ingredients": [
+      {
+        "name": "Comté",
+        "quantity": 1,
+        "unit": ""
+      },
+      {
+        "name": "Olive dénoyautée",
+        "quantity": 1,
+        "unit": ""
+      },
+      {
+        "name": "Chorizo",
+        "quantity": 1,
+        "unit": ""
+      },
+      {
+        "name": "Tomates séchées",
+        "quantity": 1,
+        "unit": ""
+      }
+    ],
+    "optional": [
+      {
+        "name": "Œufs",
+        "quantity": 1,
+        "unit": ""
+      },
+      {
+        "name": "Farine",
+        "quantity": 1,
+        "unit": ""
+      },
+      {
+        "name": "Lait",
+        "quantity": 1,
+        "unit": ""
+      },
+      {
+        "name": "Levure",
+        "quantity": 1,
+        "unit": ""
+      }
+    ]
   }
 ]
