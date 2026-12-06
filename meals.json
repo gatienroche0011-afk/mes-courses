@@ -3146,5 +3146,48 @@
         "unit": ""
       }
     ]
+  },
+  {
+    "id": 1796581246699,
+    "name": "Pinsa tartiflette",
+    "emoji": "🍽️",
+    "cat": "autre",
+    "servings": 2,
+    "desc": "",
+    "author": "Gatien et Margot",
+    "authorColor": "#2ECC71",
+    "ingredients": [
+      {
+        "name": "Pinsa",
+        "quantity": 1,
+        "unit": ""
+      },
+      {
+        "name": "Crème fraîche épaisse",
+        "quantity": 1,
+        "unit": ""
+      },
+      {
+        "name": "Oignon",
+        "quantity": 1,
+        "unit": ""
+      },
+      {
+        "name": "Lardons",
+        "quantity": 1,
+        "unit": ""
+      },
+      {
+        "name": "Pomme de terre",
+        "quantity": 1,
+        "unit": ""
+      },
+      {
+        "name": "Reblochon",
+        "quantity": 1,
+        "unit": ""
+      }
+    ],
+    "optional": []
   }
 ]
