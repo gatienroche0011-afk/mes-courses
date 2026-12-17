@@ -3189,5 +3189,49 @@
       }
     ],
     "optional": []
+  },
+  {
+    "id": 1797536692202,
+    "name": "Gnocci sauce a l'ail",
+    "emoji": "🍽️",
+    "cat": "pâtes",
+    "servings": 2,
+    "desc": "",
+    "author": "Gatien et Margot",
+    "authorColor": "#D4605A",
+    "ingredients": [
+      {
+        "name": "Gnocci",
+        "quantity": 1,
+        "unit": ""
+      },
+      {
+        "name": "Epinard",
+        "quantity": 1,
+        "unit": ""
+      },
+      {
+        "name": "Tomate cerise",
+        "quantity": 1,
+        "unit": ""
+      }
+    ],
+    "optional": [
+      {
+        "name": "Concentré de tomate",
+        "quantity": 1,
+        "unit": ""
+      },
+      {
+        "name": "Ail",
+        "quantity": 1,
+        "unit": ""
+      },
+      {
+        "name": "Pesto vert",
+        "quantity": 1,
+        "unit": ""
+      }
+    ]
   }
 ]
