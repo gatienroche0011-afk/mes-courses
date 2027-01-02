@@ -3233,5 +3233,34 @@
         "unit": ""
       }
     ]
+  },
+  {
+    "id": 1798908805184,
+    "name": "Couscous du pauvre",
+    "emoji": "🍽️",
+    "cat": "autre",
+    "servings": 2,
+    "desc": "",
+    "author": "Gatien et Margot",
+    "authorColor": "#D4605A",
+    "ingredients": [
+      {
+        "name": "Ratatouille cassegrain",
+        "quantity": 1,
+        "unit": ""
+      },
+      {
+        "name": "Chipolatas",
+        "quantity": 4,
+        "unit": ""
+      }
+    ],
+    "optional": [
+      {
+        "name": "Semoule",
+        "quantity": 1,
+        "unit": ""
+      }
+    ]
   }
 ]
